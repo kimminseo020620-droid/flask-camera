@@ -4,8 +4,6 @@ WORKDIR /app
 
 COPY . .
 
-RUN apt-get update && apt-get install -y libgl1 libglib2.0-0
-
-RUN pip install flask opencv-python
+RUN pip install -r requirements.txt
 
 CMD ["python", "app.py"]
